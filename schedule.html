@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zephyr Saloon - Staff Schedule</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <input type="checkbox" id="mtoggle" aria-label="Toggle navigation menu">
+    <header>
+        <div class="lsection">
+        <label for="mtoggle" class="mlabel">☰</label>
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+            Zephyr<span>Saloon</span></div>
+        </div>
+        <div class="rsection">
+        <a href="booking.html" button class="signin">
+            Book Your Appointment now!<span><i class="bi bi-person-circle"></i></span>
+        </a>
+        </div>
+    </header>
+    <nav class="sidenav">
+        <a href="index.html">Home</a>
+        <hr>
+        <a href="staff.html">View Our Staff</a>
+        <hr>    
+        <a href="schedule.html">View Staff Schedule</a>
+        <hr>
+        <a href="history.html">Client History</a>
+        <hr>
+        <a href="pricing.html">Pricings</a>
+        <hr>
+        <a href="services.html">Services</a>
+        <hr>
+        <a href="confirmation.html">Future Appointments</a>
+    </nav>
+
+    <section class="schedulesection">
+    <div class="schedulecontainer">
+        <h1>Staff Schedule</h1>
+        <p class="pagedescription">
+            View our staff members' availability and schedule. 
+            Select a staff member below to see their weekly schedule.
+            If staff is not available for the week there will be a not available sign below
+        </p>
+        
+        <label for="staffSelect">Choose a staff member:</label>
+        
+        <select id="staffSelect">
+          <option value="">Select Staff</option>
+          <option value="alex">Alex</option>
+          <option value="sam">Sam</option>
+          <option value="jordan">Jordan</option>
+          <option value="seif">Seif</option>
+          <option value="max">Max</option>
+          <option value="dorthy">Dorthy</option>
+        </select>
+        
+        <p id="scheduleOutput"></p>
+    </div>
+</section>
+
+    <footer class="footer">
+    <div class="footercontent">
+    <div class="footerleft">
+      <h3>Zephyr Saloon</h3>
+    </div>
+    
+    <div class="sociallinks">
+      <a href="https://www.facebook.com">Facebook</a>
+      <a href="https://www.instagram.com">Instagram</a>
+      <a href="https://www.x.com">Twitter</a>
+    </div>
+    
+    <div class="footerright">
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </div>
+    </footer>
+  <script src="main.js"></script>
+  
+</body>  
+</html>
